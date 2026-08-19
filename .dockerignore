@@ -1,0 +1,11 @@
+target/
+.mvn/
+.git/
+.gitignore
+.idea/
+*.iml
+HELP.md
+mvnw
+mvnw.cmd
+*.log
+shared_upload_files/
