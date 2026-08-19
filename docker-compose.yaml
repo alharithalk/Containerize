@@ -1,8 +1,8 @@
 services:
   containerize-app:
     build:
-      context: .
-      dockerfile: Dockerfile
+      context: ../../../../../../../../Containerize
+      dockerfile: ../../../../../../../../Containerize/Dockerfile
     image: containerize-app:1.0
     container_name: containerize-app
     ports:
