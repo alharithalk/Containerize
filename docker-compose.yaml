@@ -10,3 +10,5 @@ services:
     volumes:
       - ./shared_upload_files:/app/uploaded_files
     restart: unless-stopped
+    environment:
+      ORACLE_PASSWORD: ${ORACLE_PASSWORD}
