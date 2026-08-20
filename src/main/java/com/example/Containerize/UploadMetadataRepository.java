@@ -1,4 +1,6 @@
 package com.example.Containerize;
 
-public class UploadMetadataRepository {
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface UploadMetadataRepository extends JpaRepository<UploadMetadata, Long> {
 }
